@@ -1,0 +1,431 @@
+{
+  "genere_le": "2026-12-05T18:42",
+  "rendement": {
+    "cible": "Rendement (t/ha) par champ et par saison",
+    "algorithme": "Random Forest (400 arbres)",
+    "n_train": 104,
+    "n_test": 36,
+    "periode_train": "1990-2015",
+    "periode_test": "2016-2024",
+    "comparaison": {
+      "Moyenne par culture (référence)": {
+        "mae": 1.139,
+        "rmse": 1.79,
+        "r2": 0.73
+      },
+      "Régression linéaire": {
+        "mae": 0.743,
+        "rmse": 1.141,
+        "r2": 0.89
+      },
+      "Random Forest": {
+        "mae": 0.525,
+        "rmse": 0.92,
+        "r2": 0.929
+      }
+    },
+    "importances": [
+      {
+        "variable": "culture_Maïs",
+        "importance": 0.6032
+      },
+      {
+        "variable": "culture_Sorgho",
+        "importance": 0.1651
+      },
+      {
+        "variable": "jours_stress",
+        "importance": 0.1171
+      },
+      {
+        "variable": "et0_mm",
+        "importance": 0.0722
+      },
+      {
+        "variable": "irrigation_mm",
+        "importance": 0.0168
+      },
+      {
+        "variable": "jours_chaleur",
+        "importance": 0.0112
+      },
+      {
+        "variable": "tmax_moy",
+        "importance": 0.0085
+      },
+      {
+        "variable": "pluie_mm",
+        "importance": 0.0037
+      },
+      {
+        "variable": "nb_irrigations",
+        "importance": 0.0021
+      },
+      {
+        "variable": "culture_Soja",
+        "importance": 0.0001
+      },
+      {
+        "variable": "culture_Coton",
+        "importance": 0.0
+      }
+    ],
+    "points_test": [
+      {
+        "saison": 2016,
+        "champ": "NE",
+        "culture": "Maïs",
+        "reel": 14.05,
+        "predit": 12.84
+      },
+      {
+        "saison": 2016,
+        "champ": "SE",
+        "culture": "Maïs",
+        "reel": 11.4,
+        "predit": 9.41
+      },
+      {
+        "saison": 2016,
+        "champ": "NW",
+        "culture": "Coton",
+        "reel": 4.94,
+        "predit": 4.7
+      },
+      {
+        "saison": 2016,
+        "champ": "SW",
+        "culture": "Coton",
+        "reel": 4.3,
+        "predit": 3.7
+      },
+      {
+        "saison": 2017,
+        "champ": "NE",
+        "culture": "Coton",
+        "reel": 4.38,
+        "predit": 4.31
+      },
+      {
+        "saison": 2017,
+        "champ": "SE",
+        "culture": "Coton",
+        "reel": 4.01,
+        "predit": 3.97
+      },
+      {
+        "saison": 2017,
+        "champ": "NW",
+        "culture": "Sorgho",
+        "reel": 7.14,
+        "predit": 7.49
+      },
+      {
+        "saison": 2017,
+        "champ": "SW",
+        "culture": "Sorgho",
+        "reel": 5.66,
+        "predit": 5.75
+      },
+      {
+        "saison": 2018,
+        "champ": "NE",
+        "culture": "Sorgho",
+        "reel": 7.44,
+        "predit": 6.63
+      },
+      {
+        "saison": 2018,
+        "champ": "SE",
+        "culture": "Sorgho",
+        "reel": 6.98,
+        "predit": 6.6
+      },
+      {
+        "saison": 2018,
+        "champ": "NW",
+        "culture": "Soja",
+        "reel": 3.72,
+        "predit": 3.5
+      },
+      {
+        "saison": 2018,
+        "champ": "SW",
+        "culture": "Soja",
+        "reel": 2.9,
+        "predit": 2.93
+      },
+      {
+        "saison": 2019,
+        "champ": "NE",
+        "culture": "Soja",
+        "reel": 3.55,
+        "predit": 3.69
+      },
+      {
+        "saison": 2019,
+        "champ": "SE",
+        "culture": "Soja",
+        "reel": 3.19,
+        "predit": 3.45
+      },
+      {
+        "saison": 2019,
+        "champ": "NW",
+        "culture": "Maïs",
+        "reel": 11.78,
+        "predit": 11.6
+      },
+      {
+        "saison": 2019,
+        "champ": "SW",
+        "culture": "Maïs",
+        "reel": 5.3,
+        "predit": 7.9
+      },
+      {
+        "saison": 2020,
+        "champ": "NE",
+        "culture": "Maïs",
+        "reel": 12.56,
+        "predit": 11.15
+      },
+      {
+        "saison": 2020,
+        "champ": "SE",
+        "culture": "Maïs",
+        "reel": 13.54,
+        "predit": 13.42
+      },
+      {
+        "saison": 2020,
+        "champ": "NW",
+        "culture": "Coton",
+        "reel": 4.76,
+        "predit": 4.71
+      },
+      {
+        "saison": 2020,
+        "champ": "SW",
+        "culture": "Coton",
+        "reel": 3.65,
+        "predit": 3.39
+      },
+      {
+        "saison": 2021,
+        "champ": "NE",
+        "culture": "Coton",
+        "reel": 4.73,
+        "predit": 4.74
+      },
+      {
+        "saison": 2021,
+        "champ": "SE",
+        "culture": "Coton",
+        "reel": 4.7,
+        "predit": 4.37
+      },
+      {
+        "saison": 2021,
+        "champ": "NW",
+        "culture": "Sorgho",
+        "reel": 7.94,
+        "predit": 8.2
+      },
+      {
+        "saison": 2021,
+        "champ": "SW",
+        "culture": "Sorgho",
+        "reel": 7.35,
+        "predit": 7.1
+      },
+      {
+        "saison": 2022,
+        "champ": "NE",
+        "culture": "Sorgho",
+        "reel": 8.02,
+        "predit": 7.85
+      },
+      {
+        "saison": 2022,
+        "champ": "SE",
+        "culture": "Sorgho",
+        "reel": 7.69,
+        "predit": 7.71
+      },
+      {
+        "saison": 2022,
+        "champ": "NW",
+        "culture": "Soja",
+        "reel": 4.14,
+        "predit": 4.51
+      },
+      {
+        "saison": 2022,
+        "champ": "SW",
+        "culture": "Soja",
+        "reel": 2.5,
+        "predit": 2.73
+      },
+      {
+        "saison": 2023,
+        "champ": "NE",
+        "culture": "Soja",
+        "reel": 3.5,
+        "predit": 3.75
+      },
+      {
+        "saison": 2023,
+        "champ": "SE",
+        "culture": "Soja",
+        "reel": 2.95,
+        "predit": 3.18
+      },
+      {
+        "saison": 2023,
+        "champ": "NW",
+        "culture": "Maïs",
+        "reel": 13.14,
+        "predit": 11.78
+      },
+      {
+        "saison": 2023,
+        "champ": "SW",
+        "culture": "Maïs",
+        "reel": 4.35,
+        "predit": 7.79
+      },
+      {
+        "saison": 2024,
+        "champ": "NE",
+        "culture": "Maïs",
+        "reel": 12.06,
+        "predit": 11.94
+      },
+      {
+        "saison": 2024,
+        "champ": "SE",
+        "culture": "Maïs",
+        "reel": 9.08,
+        "predit": 9.21
+      },
+      {
+        "saison": 2024,
+        "champ": "NW",
+        "culture": "Coton",
+        "reel": 4.06,
+        "predit": 4.03
+      },
+      {
+        "saison": 2024,
+        "champ": "SW",
+        "culture": "Coton",
+        "reel": 3.23,
+        "predit": 2.59
+      }
+    ]
+  },
+  "stress": {
+    "cible": "Stress hydrique dans les 48 h (Ks < 0,85)",
+    "algorithme": "Gradient Boosting (300 arbres, profondeur 3), classes pondérées",
+    "n_train": 14166,
+    "n_test": 4944,
+    "taux_positifs_test": 0.356,
+    "periode_train": "1990-2015",
+    "periode_test": "2016-2024",
+    "comparaison": {
+      "Règle à seuil du S1 (référence)": {
+        "precision": 0.69,
+        "rappel": 0.993,
+        "f1": 0.814,
+        "matrice": [
+          [
+            2401,
+            785
+          ],
+          [
+            13,
+            1745
+          ]
+        ]
+      },
+      "Gradient Boosting": {
+        "precision": 0.907,
+        "rappel": 0.97,
+        "f1": 0.937,
+        "matrice": [
+          [
+            3011,
+            175
+          ],
+          [
+            53,
+            1705
+          ]
+        ]
+      }
+    },
+    "importances": [
+      {
+        "variable": "humidite_sol",
+        "importance": 0.8987
+      },
+      {
+        "variable": "culture_Coton",
+        "importance": 0.0569
+      },
+      {
+        "variable": "culture_Soja",
+        "importance": 0.0221
+      },
+      {
+        "variable": "irrigation_3j",
+        "importance": 0.0079
+      },
+      {
+        "variable": "delta_sol_3j",
+        "importance": 0.0045
+      },
+      {
+        "variable": "jour",
+        "importance": 0.0037
+      },
+      {
+        "variable": "pluie_prevue_48h",
+        "importance": 0.0021
+      },
+      {
+        "variable": "tmax_prevue_48h",
+        "importance": 0.0013
+      },
+      {
+        "variable": "et0_mm",
+        "importance": 0.0009
+      },
+      {
+        "variable": "tmin",
+        "importance": 0.0006
+      },
+      {
+        "variable": "pluie_3j",
+        "importance": 0.0006
+      },
+      {
+        "variable": "tmax",
+        "importance": 0.0004
+      },
+      {
+        "variable": "hr",
+        "importance": 0.0002
+      },
+      {
+        "variable": "culture_Maïs",
+        "importance": 0.0
+      },
+      {
+        "variable": "culture_Sorgho",
+        "importance": 0.0
+      }
+    ]
+  }
+}

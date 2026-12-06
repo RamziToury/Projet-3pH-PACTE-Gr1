@@ -1,0 +1,42 @@
+# Lancer toute la plateforme :  docker compose up --build
+# Tableau de bord : http://localhost:3000   ·   API (doc Swagger) : http://localhost:8000/docs
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: agriprecision
+      POSTGRES_USER: agri
+      POSTGRES_PASSWORD: agri
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agri -d agriprecision"]
+      interval: 3s
+      retries: 20
+
+  backend:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    environment:
+      DATABASE_URL: postgresql+psycopg2://agri:agri@db:5432/agriprecision
+      METEO_REGLES: replay
+    ports: ["8000:8000"]
+    depends_on:
+      db: { condition: service_healthy }
+
+  simulator:
+    build: { context: ., dockerfile: simulator/Dockerfile }
+    environment:
+      API_URL: http://backend:8000
+      DATA_DIR: /data
+      PRECHARGEMENT_JOURS: 20
+      VITESSE: 1
+    volumes: ["./data/processed:/data:ro"]
+    depends_on: [backend]
+    restart: on-failure
+
+  frontend:
+    build: ./frontend
+    ports: ["3000:80"]
+    depends_on: [backend]
+
+volumes:
+  pgdata:
