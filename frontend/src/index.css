@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+  --color-papier: #f7f7f5;
+  --color-encre: #1b1f1d;
+  --color-gris: #6b706c;
+  --color-trait: #dcdedb;
+  --color-vert: #2e6b45;
+  --color-eau: #2563a8;
+  --color-ambre: #b7791f;
+  --color-rouge: #b42318;
+}
+
+html, body { background: var(--color-papier); color: var(--color-encre); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.etiquette { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--color-gris); }
+.recharts-cartesian-axis-tick-value { font-family: var(--font-mono); font-size: 11px; fill: var(--color-gris); }
+.recharts-tooltip-wrapper { font-family: var(--font-mono); font-size: 12px; }
