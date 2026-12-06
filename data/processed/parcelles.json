@@ -1,0 +1,62 @@
+{
+  "exploitation": {
+    "nom": "USDA-ARS Bushland — CPRL",
+    "localisation": "Bushland, Texas (États-Unis)",
+    "latitude": 35.19,
+    "longitude": -102.1,
+    "altitude_m": 1170,
+    "climat": "Semi-aride (transposable au contexte marocain)"
+  },
+  "saison_rejouee": 2025,
+  "parcelles": [
+    {
+      "code": "NE",
+      "nom": "Champ NE",
+      "surface_ha": 4.4,
+      "culture": "Coton",
+      "type_sol": "Pullman argilo-limoneux",
+      "strategie": "Irrigation pleine",
+      "methode_irrigation": "Pivot central",
+      "seuil_humidite": 28.0,
+      "seuil_haut": 34.4
+    },
+    {
+      "code": "SE",
+      "nom": "Champ SE",
+      "surface_ha": 4.4,
+      "culture": "Coton",
+      "type_sol": "Pullman argilo-limoneux",
+      "strategie": "Déficitaire 75 %",
+      "methode_irrigation": "Pivot central",
+      "seuil_humidite": 28.0,
+      "seuil_haut": 34.4
+    },
+    {
+      "code": "NW",
+      "nom": "Champ NW",
+      "surface_ha": 4.4,
+      "culture": "Sorgho",
+      "type_sol": "Pullman argilo-limoneux",
+      "strategie": "Irrigation pleine",
+      "methode_irrigation": "Goutte-à-goutte enterré",
+      "seuil_humidite": 28.0,
+      "seuil_haut": 34.4
+    },
+    {
+      "code": "SW",
+      "nom": "Champ SW",
+      "surface_ha": 4.4,
+      "culture": "Sorgho",
+      "type_sol": "Pullman argilo-limoneux",
+      "strategie": "Déficitaire 50 %",
+      "methode_irrigation": "Goutte-à-goutte enterré",
+      "seuil_humidite": 28.0,
+      "seuil_haut": 34.4
+    }
+  ],
+  "sol": {
+    "capacite_champ": 36.0,
+    "point_fletrissement": 20.0,
+    "profondeur_racinaire_mm": 600.0
+  }
+}
